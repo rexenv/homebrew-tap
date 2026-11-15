@@ -1,10 +1,10 @@
 cask "rexenv" do
-  version "0.9.7"
+  version "0.9.8"
   # version + sha256 are bumped AUTOMATICALLY by this repo's update-cask workflow
   # when a Release is published; the hash is computed from the DOWNLOADED release
   # asset, never a local build. Don't edit them by hand unless the automation is
   # broken.
-  sha256 "6be8274ede73bf639828ff1ae9f86f706a6fd4b4cd6bbccee61e0932d20af659"
+  sha256 "4cf72867aa40597c366a0c0047101ddd8ef389481eb4b6f2b0fd7c2d380e4f61"
 
   # The dmg is released on rexenv/rexenv (since 30 Sep 2026, the day the app repo went
   # public — every download from the source repository). Until then it was released
