@@ -76,7 +76,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: macos-latest, expect: app }
+          # A named image, not `macos-latest`: from 14 Dec 2026 the `macos-latest` job
+          # was never given a runner ("The job was not acquired by Runner of type hosted
+          # even after multiple attempts", cancelled at 15 minutes) — two weekly runs and
+          # five tries on 24 Dec, the day 0.9.10 was published. rexenv's release lane
+          # asks for `macos-15` and got one that same day.
+          - { os: macos-15, expect: app }
           - { os: macos-15-intel, expect: app }
           - { os: ubuntu-22.04, expect: deb }
           - { os: ubuntu-24.04-arm, expect: deb }
